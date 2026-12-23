@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/favicon.ico"><link href="https://cdnjs.cloudflare.com/ajax/libs/element-ui/2.14.0/theme-chalk/index.min.css" rel="stylesheet"><link href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/4.0.0/github-markdown.min.css" rel="stylesheet"><link href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.12.0/katex.min.css" rel="stylesheet"><link href="https://cdnjs.cloudflare.com/ajax/libs/muse-ui/3.0.2/muse-ui.min.css" rel="stylesheet"><title>Hcode OnlineJudge</title><script>// IE 10 and earlier
+    if (window.navigator.userAgent.indexOf('MSIE ') > 0 &&
+      window.confirm('Your browser is not supported, click \'OK\' to update')) {
+      window.location = 'http://outdatedbrowser.com'
+    }</script><style>@-webkit-keyframes enter {
+      0% {
+        opacity: 0;
+        top: -10px;
+      }
+
+      5% {
+        opacity: 1;
+        top: 0px;
+      }
+
+      50.9% {
+        opacity: 1;
+        top: 0px;
+      }
+
+      55.9% {
+        opacity: 0;
+        top: 10px;
+      }
+    }
+
+    @keyframes enter {
+      0% {
+        opacity: 0;
+        top: -10px;
+      }
+
+      5% {
+        opacity: 1;
+        top: 0px;
+      }
+
+      50.9% {
+        opacity: 1;
+        top: 0px;
+      }
+
+      55.9% {
+        opacity: 0;
+        top: 10px;
+      }
+    }
+
+    @-moz-keyframes enter {
+      0% {
+        opacity: 0;
+        top: -10px;
+      }
+
+      5% {
+        opacity: 1;
+        top: 0px;
+      }
+
+      50.9% {
+        opacity: 1;
+        top: 0px;
+      }
+
+      55.9% {
+        opacity: 0;
+        top: 10px;
+      }
+    }
+
+    body {
+      background: #f8f8f9;
+    }
+
+    #app-loader {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      margin-left: -27.5px;
+      margin-top: -27.5px;
+    }
+
+    #app-loader .square {
+      background: #2d8cf0;
+      width: 15px;
+      height: 15px;
+      float: left;
+      top: -10px;
+      margin-right: 5px;
+      margin-top: 5px;
+      position: relative;
+      opacity: 0;
+      -webkit-animation: enter 6s infinite;
+      animation: enter 6s infinite;
+    }
+
+    #app-loader .enter {
+      top: 0px;
+      opacity: 1;
+    }
+
+    #app-loader .square:nth-child(1) {
+      -webkit-animation-delay: 1.8s;
+      -moz-animation-delay: 1.8s;
+      animation-delay: 1.8s;
+    }
+
+    #app-loader .square:nth-child(2) {
+      -webkit-animation-delay: 2.1s;
+      -moz-animation-delay: 2.1s;
+      animation-delay: 2.1s;
+    }
+
+    #app-loader .square:nth-child(3) {
+      -webkit-animation-delay: 2.4s;
+      -moz-animation-delay: 2.4s;
+      animation-delay: 2.4s;
+      background: #ff9900;
+    }
+
+    #app-loader .square:nth-child(4) {
+      -webkit-animation-delay: 0.9s;
+      -moz-animation-delay: 0.9s;
+      animation-delay: 0.9s;
+    }
+
+    #app-loader .square:nth-child(5) {
+      -webkit-animation-delay: 1.2s;
+      -moz-animation-delay: 1.2s;
+      animation-delay: 1.2s;
+    }
+
+    #app-loader .square:nth-child(6) {
+      -webkit-animation-delay: 1.5s;
+      -moz-animation-delay: 1.5s;
+      animation-delay: 1.5s;
+    }
+
+    #app-loader .square:nth-child(8) {
+      -webkit-animation-delay: 0.3s;
+      -moz-animation-delay: 0.3s;
+      animation-delay: 0.3s;
+    }
+
+    #app-loader .square:nth-child(9) {
+      -webkit-animation-delay: 0.6s;
+      -moz-animation-delay: 0.6s;
+      animation-delay: 0.6s;
+    }
+
+    #app-loader .clear {
+      clear: both;
+    }
+
+    #app-loader .last {
+      margin-right: 0;
+    }
+
+    #app-loader .loader-content {
+      color: #3498db;
+      font-size: 16px;
+      font-weight: 600;
+    }</style><link href="/assets/css/chunk-07fef227.dd0638c0.css" rel="prefetch"><link href="/assets/css/chunk-1b4129a7.124a2658.css" rel="prefetch"><link href="/assets/css/chunk-20ae1f7a.bd2b9756.css" rel="prefetch"><link href="/assets/css/chunk-21732d96.7ffbb0e4.css" rel="prefetch"><link href="/assets/css/chunk-2b52b4fe.4bd974eb.css" rel="prefetch"><link href="/assets/css/chunk-38b07b5d.d08c53cd.css" rel="prefetch"><link href="/assets/css/chunk-3ef84ff5.2e173096.css" rel="prefetch"><link href="/assets/css/chunk-4b10e546.b138f6af.css" rel="prefetch"><link href="/assets/css/chunk-4d9c9612.9701e521.css" rel="prefetch"><link href="/assets/css/chunk-5ccaeea6.538967dc.css" rel="prefetch"><link href="/assets/css/chunk-6143454e.81efbd64.css" rel="prefetch"><link href="/assets/css/chunk-66e00e7b.35c49c42.css" rel="prefetch"><link href="/assets/css/chunk-69dafeb6.b2bf7e1f.css" rel="prefetch"><link href="/assets/css/chunk-704026c8.d02eb9cf.css" rel="prefetch"><link href="/assets/css/chunk-7173f132.6d0eea52.css" rel="prefetch"><link href="/assets/css/chunk-756de156.29b9bcf7.css" rel="prefetch"><link href="/assets/css/chunk-77cebcf7.c85ec77e.css" rel="prefetch"><link href="/assets/css/chunk-79937758.1520f1db.css" rel="prefetch"><link href="/assets/css/chunk-7b553d40.12f4d6cf.css" rel="prefetch"><link href="/assets/css/chunk-9d802ec6.097d62b1.css" rel="prefetch"><link href="/assets/css/chunk-9eb5193e.7c48fd9a.css" rel="prefetch"><link href="/assets/css/chunk-aa4e84b8.650412cb.css" rel="prefetch"><link href="/assets/css/chunk-ae9249ea.17d455d1.css" rel="prefetch"><link href="/assets/css/chunk-c10d038a.8a92eae6.css" rel="prefetch"><link href="/assets/css/chunk-cc9cb1b0.9f873680.css" rel="prefetch"><link href="/assets/css/chunk-d40011b4.2e19e2f1.css" rel="prefetch"><link href="/assets/css/chunk-d949e95a.c00ebbcc.css" rel="prefetch"><link href="/assets/css/monaco-editor-wrapper.f338d579.css" rel="prefetch"><link href="/assets/js/chunk-07fef227.c405f329.js" rel="prefetch"><link href="/assets/js/chunk-1b4129a7.dd0e0cd1.js" rel="prefetch"><link href="/assets/js/chunk-20ae1f7a.9ce2579a.js" rel="prefetch"><link href="/assets/js/chunk-21732d96.b5aafa03.js" rel="prefetch"><link href="/assets/js/chunk-2b52b4fe.678a18ac.js" rel="prefetch"><link href="/assets/js/chunk-2d0a3196.9ce744a9.js" rel="prefetch"><link href="/assets/js/chunk-2d0a3577.ab9d40ac.js" rel="prefetch"><link href="/assets/js/chunk-2d0a40c8.3d1ae686.js" rel="prefetch"><link href="/assets/js/chunk-2d0a43df.18becbdc.js" rel="prefetch"><link href="/assets/js/chunk-2d0a4bbf.7bb1ff25.js" rel="prefetch"><link href="/assets/js/chunk-2d0aa90c.ce2f2ec6.js" rel="prefetch"><link href="/assets/js/chunk-2d0aab07.89bc8379.js" rel="prefetch"><link href="/assets/js/chunk-2d0abc00.97973b19.js" rel="prefetch"><link href="/assets/js/chunk-2d0ae937.e2d7bea8.js" rel="prefetch"><link href="/assets/js/chunk-2d0aeb45.cf80a428.js" rel="prefetch"><link href="/assets/js/chunk-2d0af08c.b6713319.js" rel="prefetch"><link href="/assets/js/chunk-2d0afa49.3d9c76ab.js" rel="prefetch"><link href="/assets/js/chunk-2d0afe0f.1e6e2f47.js" rel="prefetch"><link href="/assets/js/chunk-2d0b1fd5.2d590f8b.js" rel="prefetch"><link href="/assets/js/chunk-2d0b21d7.612fc5d6.js" rel="prefetch"><link href="/assets/js/chunk-2d0b2762.63c257c7.js" rel="prefetch"><link href="/assets/js/chunk-2d0b2b36.638f3564.js" rel="prefetch"><link href="/assets/js/chunk-2d0b6187.faa400af.js" rel="prefetch"><link href="/assets/js/chunk-2d0ba136.37b863d5.js" rel="prefetch"><link href="/assets/js/chunk-2d0bb267.dacb2bc5.js" rel="prefetch"><link href="/assets/js/chunk-2d0bcec1.47e3110e.js" rel="prefetch"><link href="/assets/js/chunk-2d0bdf38.2908290c.js" rel="prefetch"><link href="/assets/js/chunk-2d0bff92.a606a2e6.js" rel="prefetch"><link href="/assets/js/chunk-2d0c0494.a69c1b1e.js" rel="prefetch"><link href="/assets/js/chunk-2d0c0a09.37289494.js" rel="prefetch"><link href="/assets/js/chunk-2d0c1ed0.b008762d.js" rel="prefetch"><link href="/assets/js/chunk-2d0c4313.efe991a6.js" rel="prefetch"><link href="/assets/js/chunk-2d0c46d1.9cfee3a7.js" rel="prefetch"><link href="/assets/js/chunk-2d0c4a95.3e6f7c33.js" rel="prefetch"><link href="/assets/js/chunk-2d0c512b.36a6146f.js" rel="prefetch"><link href="/assets/js/chunk-2d0c86e3.5ddaeb81.js" rel="prefetch"><link href="/assets/js/chunk-2d0c8f4c.2b4544e7.js" rel="prefetch"><link href="/assets/js/chunk-2d0cf16e.c09ab0be.js" rel="prefetch"><link href="/assets/js/chunk-2d0d056d.d961435a.js" rel="prefetch"><link href="/assets/js/chunk-2d0d0645.79e6d8b6.js" rel="prefetch"><link href="/assets/js/chunk-2d0d2f22.c931b81a.js" rel="prefetch"><link href="/assets/js/chunk-2d0d362a.43ca49bb.js" rel="prefetch"><link href="/assets/js/chunk-2d0d61fd.f101886b.js" rel="prefetch"><link href="/assets/js/chunk-2d0d7e63.a8c61c4c.js" rel="prefetch"><link href="/assets/js/chunk-2d0dda4e.ba090f11.js" rel="prefetch"><link href="/assets/js/chunk-2d0de971.fdbd4783.js" rel="prefetch"><link href="/assets/js/chunk-2d0e1b57.80be9ce7.js" rel="prefetch"><link href="/assets/js/chunk-2d0e1fbe.27277bab.js" rel="prefetch"><link href="/assets/js/chunk-2d0e22d6.98313bf6.js" rel="prefetch"><link href="/assets/js/chunk-2d0e4fe5.71cbf3ed.js" rel="prefetch"><link href="/assets/js/chunk-2d0e542a.30ac4922.js" rel="prefetch"><link href="/assets/js/chunk-2d0e57ec.40917f17.js" rel="prefetch"><link href="/assets/js/chunk-2d0e5b34.e9faf7f5.js" rel="prefetch"><link href="/assets/js/chunk-2d0e6553.5d639c3a.js" rel="prefetch"><link href="/assets/js/chunk-2d0e6c86.512b3e0f.js" rel="prefetch"><link href="/assets/js/chunk-2d0ea098.dbf04e4e.js" rel="prefetch"><link href="/assets/js/chunk-2d0f0a11.60f6aa66.js" rel="prefetch"><link href="/assets/js/chunk-2d208ac5.9644e445.js" rel="prefetch"><link href="/assets/js/chunk-2d208bdf.02779156.js" rel="prefetch"><link href="/assets/js/chunk-2d209408.bf509a39.js" rel="prefetch"><link href="/assets/js/chunk-2d20eff5.b8e9676d.js" rel="prefetch"><link href="/assets/js/chunk-2d20f745.c05091a3.js" rel="prefetch"><link href="/assets/js/chunk-2d20ff23.f610d066.js" rel="prefetch"><link href="/assets/js/chunk-2d2138c7.cd93421f.js" rel="prefetch"><link href="/assets/js/chunk-2d216f3b.f370505d.js" rel="prefetch"><link href="/assets/js/chunk-2d217e5b.79d92160.js" rel="prefetch"><link href="/assets/js/chunk-2d21ab79.84950275.js" rel="prefetch"><link href="/assets/js/chunk-2d21b84a.8fb80f80.js" rel="prefetch"><link href="/assets/js/chunk-2d21dcd2.51bdc7d6.js" rel="prefetch"><link href="/assets/js/chunk-2d21f327.0be3158d.js" rel="prefetch"><link href="/assets/js/chunk-2d2214b3.79d88253.js" rel="prefetch"><link href="/assets/js/chunk-2d221799.2a3b3f7e.js" rel="prefetch"><link href="/assets/js/chunk-2d221814.60cf5cc1.js" rel="prefetch"><link href="/assets/js/chunk-2d221a34.a9459e8c.js" rel="prefetch"><link href="/assets/js/chunk-2d22502a.cde7f1a6.js" rel="prefetch"><link href="/assets/js/chunk-2d226775.255a800e.js" rel="prefetch"><link href="/assets/js/chunk-2d228ca6.14b172e3.js" rel="prefetch"><link href="/assets/js/chunk-2d229411.f190234b.js" rel="prefetch"><link href="/assets/js/chunk-2d2295e9.0bb7d5c4.js" rel="prefetch"><link href="/assets/js/chunk-2d22c171.2eadde1b.js" rel="prefetch"><link href="/assets/js/chunk-2d22c2b8.69a1ce30.js" rel="prefetch"><link href="/assets/js/chunk-2d22ca58.39d82d95.js" rel="prefetch"><link href="/assets/js/chunk-2d2311f7.69e84138.js" rel="prefetch"><link href="/assets/js/chunk-2d2371be.6a6d9715.js" rel="prefetch"><link href="/assets/js/chunk-2d237ee7.8bf098a6.js" rel="prefetch"><link href="/assets/js/chunk-2d238465.abc819c2.js" rel="prefetch"><link href="/assets/js/chunk-38b07b5d.95c17a67.js" rel="prefetch"><link href="/assets/js/chunk-3ef84ff5.d1f1cbc7.js" rel="prefetch"><link href="/assets/js/chunk-4b10e546.937d008d.js" rel="prefetch"><link href="/assets/js/chunk-4d9c9612.4ca9259c.js" rel="prefetch"><link href="/assets/js/chunk-5ccaeea6.45c036f6.js" rel="prefetch"><link href="/assets/js/chunk-6143454e.80850991.js" rel="prefetch"><link href="/assets/js/chunk-66e00e7b.5619159d.js" rel="prefetch"><link href="/assets/js/chunk-69dafeb6.de04d921.js" rel="prefetch"><link href="/assets/js/chunk-704026c8.f6a6ea96.js" rel="prefetch"><link href="/assets/js/chunk-7173f132.fc41b073.js" rel="prefetch"><link href="/assets/js/chunk-74597c67.6b5d2819.js" rel="prefetch"><link href="/assets/js/chunk-7532b3ea.dc9f1028.js" rel="prefetch"><link href="/assets/js/chunk-756de156.af9008f5.js" rel="prefetch"><link href="/assets/js/chunk-77cebcf7.794db513.js" rel="prefetch"><link href="/assets/js/chunk-79937758.48471bd7.js" rel="prefetch"><link href="/assets/js/chunk-7b553d40.a382eb30.js" rel="prefetch"><link href="/assets/js/chunk-9d802ec6.64e5c20b.js" rel="prefetch"><link href="/assets/js/chunk-9eb5193e.54031cf3.js" rel="prefetch"><link href="/assets/js/chunk-aa4e84b8.9dd2fbcf.js" rel="prefetch"><link href="/assets/js/chunk-ae9249ea.1f271630.js" rel="prefetch"><link href="/assets/js/chunk-c10d038a.909ce1ea.js" rel="prefetch"><link href="/assets/js/chunk-cc9cb1b0.e77c96ce.js" rel="prefetch"><link href="/assets/js/chunk-d40011b4.9ad04cc7.js" rel="prefetch"><link href="/assets/js/chunk-d949e95a.41199163.js" rel="prefetch"><link href="/assets/js/monaco-editor-wrapper.ec5c20d5.js" rel="prefetch"><link href="/assets/css/app.f8d99341.css" rel="preload" as="style"><link href="/assets/css/chunk-vendors.81558f35.css" rel="preload" as="style"><link href="/assets/js/app.005feeeb.js" rel="preload" as="script"><link href="/assets/js/chunk-vendors.a516bcad.js" rel="preload" as="script"><link href="/assets/css/chunk-vendors.81558f35.css" rel="stylesheet"><link href="/assets/css/app.f8d99341.css" rel="stylesheet"></head><body><noscript><strong>We're sorry but hoj-vue doesn't work properly without JavaScript enabled. Please enable it to continue.</strong></noscript><div id="app"></div><div id="app-loader"><div class="square"></div><div class="square"></div><div class="square last"></div><div class="square clear"></div><div class="square"></div><div class="square last"></div><div class="square clear"></div><div class="square"></div><div class="square last"></div><div class="loader-content"><span>Loading...</span></div></div><script src="https://cdnjs.cloudflare.com/ajax/libs/vue/2.6.11/vue.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/vue-router/3.2.0/vue-router.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.26.0/axios.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/element-ui/2.15.3/index.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/10.3.2/highlight.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/locale/zh-cn.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/locale/en-gb.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/locale/ja.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/locale/ko.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/4.9.0-rc.1/echarts.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/vue-echarts/5.0.0-beta.0/vue-echarts.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/vuex/3.5.1/vuex.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.12.0/katex.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.12.0/contrib/auto-render.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/muse-ui/3.0.2/muse-ui.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script><script src="/assets/js/chunk-vendors.a516bcad.js"></script><script src="/assets/js/app.005feeeb.js"></script></body></html>
